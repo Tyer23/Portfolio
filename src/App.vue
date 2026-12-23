@@ -8,19 +8,25 @@
                  </li>
               </ul>
 
-              <ul class="navbar-nav">
-                 <li class="nav-item">
-                    <router-link to="/" class="nav-link nav-effect">Home</router-link>
-                 </li>
-                 <li class="nav-item">
-                    <router-link to="/experiences" class="nav-link nav-effect">Experiences</router-link>
-                 </li>
-                 <li class="nav-item">
-                    <router-link to="/projects" class="nav-link nav-effect">Projects</router-link>
-                 </li>
-                 <li class="nav-item">
-                    <router-link to="/contact" class="nav-link nav-effect">Contact me</router-link>
-                 </li>
+              <button type="button" class="menu-btn" :aria-expanded="menuOpen" aria-controls="main-menu" :aria-label="menuOpen ? 'Close menu' : 'Open menu'" @click="menuOpen = !menuOpen">
+                 <span></span>
+                 <span></span>
+                 <span></span>
+              </button>
+
+              <ul id="main-menu" class="navbar-nav main-menu" :class="{ open: menuOpen }">
+                  <li class="nav-item">
+                     <router-link to="/" class="nav-link nav-effect">Home</router-link>
+                  </li>
+                  <li class="nav-item">
+                     <router-link to="/experiences" class="nav-link nav-effect">Experiences</router-link>
+                  </li>
+                  <li class="nav-item">
+                     <router-link to="/projects" class="nav-link nav-effect">Projects</router-link>
+                  </li>
+                  <li class="nav-item">
+                     <router-link to="/contact" class="nav-link nav-effect">Contact me</router-link>
+                  </li>
               </ul>
          </div>
       </nav>
@@ -73,12 +79,12 @@
    import { useRoute } from 'vue-router'
 
    const route = useRoute()
-   const navKey = ref(0)
+   const menuOpen = ref(false)
 
    watch(
       () => route.fullPath,
       () => {
-         navKey.value++
+         menuOpen.value = false
       }
    )
 </script>
@@ -173,16 +179,61 @@
       padding: 8px 14px;
    }
 
-   /* Smaller links on phones */
-   @media (max-width: 575px) {
-      .app .navbar .navbar-nav {
-         gap: 0;
+   /* Menu icon to be hidden on ipad or laptop */
+   .menu-btn {
+      display: none;
+   }
+
+   /* Phone menu */
+   @media (max-width: 767px) {
+      .menu-btn {
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         justify-content: center;
+         gap: 5px;
+         width: 46px;
+         height: 46px;
+         padding: 0;
+         border: 2px solid #003366;
+         border-radius: 8px;
+         background: transparent;
       }
 
-      .app .navbar .navbar-nav .nav-effect {
-         padding: 6px;
-         font-size: 16px;
+      .menu-btn span {
+         width: 22px;
+         height: 3px;
+         border-radius: 2px;
+         background: #003366;
       }
+
+      .app .navbar .main-menu {
+         display: none;
+      }
+
+      .app .navbar .main-menu.open {
+         display: flex;
+         flex-direction: column;
+         gap: 4px;
+         position: absolute;
+         top: 100%;
+         left: 12px;
+         right: 12px;
+         z-index: 20;
+         padding: 10px;
+         border: 2px solid #003366;
+         border-radius: 12px;
+         background: #ffffff;
+      }
+
+      .app .navbar .main-menu .nav-effect {
+         padding: 12px 14px;
+         font-size: 18px;
+      }
+
+      .page-content {
+         padding-top: 24px;
+      } 
    }
 
    /* Footer */
