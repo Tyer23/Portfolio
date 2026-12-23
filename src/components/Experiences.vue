@@ -46,7 +46,6 @@
 
                    <p class="desc">Provide high-quality and consistent customer service and promote a healthy work environment to other team members</p>
                    <ul class="tasks">
-                      <li>Take and deliver orders in a friendly manner</li>
                       <li>Coordinate with team members and managers with clear communication to maintain efficient workflow, especially during peak hours</li>
                       <li>Resolve customer concerns quickly and professionally</li>
                       <li>Follow restaurant policies and procedures to maintain the healthy working environment</li> 
