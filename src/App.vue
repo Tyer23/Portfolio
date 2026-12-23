@@ -92,7 +92,6 @@
 <style>
    .page-content {
       padding-top: 80px; 
-      min-height: 150vh;
    }
 
    .page-wrapper {

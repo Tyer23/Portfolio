@@ -6,7 +6,7 @@
         </div>
      
         <div class="right">
-          <img src="../assets/experience.jpg" alt="Experience" />
+          <img src="../assets/experience.jpg" alt="" />
         </div>
     </div>
 

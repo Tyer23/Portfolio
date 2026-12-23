@@ -91,13 +91,13 @@
     }
 
     .right {
-      flex: 0 0 250px;
+      flex: 0 0 360px;
     }
 
     .right img {
       display: block;
       width: 100%;
-      max-width: 250px;
+      max-width: 360px;
       height: auto;
       border-radius: 12px;
       object-fit: cover;

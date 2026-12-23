@@ -2,10 +2,11 @@
     <div class="container">
         <div class="left">
           <h1 class="mt-0">Projects</h1>
+          <p>Websites I've designed and built</p>
         </div>
      
         <div class="right">
-          <img src="../assets/project.png" alt="Projects" />
+          <img src="../assets/project.jpg" alt="" />
         </div>
     </div>
 
@@ -64,6 +65,12 @@
       color: rgb(255, 0, 0);
       font-weight: bold;
       margin-bottom: 20px;
+    }
+
+    .left p {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      font-size: 1.25em;
     }
 
     .right {
