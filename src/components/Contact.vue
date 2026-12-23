@@ -102,4 +102,22 @@
       border-radius: 12px;
       object-fit: cover;
     }
+
+    /* Phone screen styles */
+    @media (max-width: 767px) {
+      .container {
+         flex-direction: column;
+         gap: 30px;
+      }
+
+      .left, .right {
+         flex: none;
+         max-width: 100%;
+      }
+
+      .right img {
+         max-width: 100%;
+         height: auto;
+      }
+    }
 </style>

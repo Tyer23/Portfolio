@@ -220,7 +220,53 @@
     }
 
     .achieve {
-        font-family: Arial, Helvetica, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .right {
+      flex: 0 1 500px;
+      min-width: 0;
+    }
+
+    .right img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+    
+
+    /* Phone screen styles */
+    @media (max-width: 767px) {
+      .container {
+         flex-direction: column;
+         gap: 30px;
+      }
+
+      .left, .right {
+         flex: none;
+         max-width: 100%;
+      }
+
+      .right img {
+         max-width: 100%;
+         height: auto;
+      }
+
+      .timeline-item {
+         flex-direction: column;
+      }
+
+      .icon {
+         flex: none;
+         width: 90px;
+         height: 90px;
+      }
+
+      .timeline-item .card {
+         flex: none;
+         width: 100%;
+      }
     }
 </style>
 

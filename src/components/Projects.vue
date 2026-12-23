@@ -9,8 +9,8 @@
         </div>
     </div>
 
-    <div class="row">
-        <div v-for="project in allProjects" :key="project.id" class="col-md-6 col-lg-4">
+    <div class="row g-4">
+        <div v-for="project in allProjects" :key="project.id" class="col-md-6">
             <!-- Make cards for each projects -->
             <div class="card h-100">
                 <img class="card-img-top" :src="imageUrl(project.image)" :alt="`${project.title}`" loading="lazy" />
@@ -131,5 +131,23 @@
 
     .button:hover {
        background: #1c5e9e; 
+    }
+
+    /* Phone screen styles */
+    @media (max-width: 767px) {
+      .container {
+         flex-direction: column;
+         gap: 30px;
+      }
+
+      .left, .right {
+         flex: none;
+         max-width: 100%;
+      }
+
+      .right img {
+         max-width: 100%;
+         height: auto;
+      }
     }
 </style>
