@@ -7,13 +7,13 @@
             like to discuss a potential opportunity or simply have a chat about technology, feel free to reach out!</p>
 
          <div class="links">
-            <a href="https://github.com/Tyer23" target="_blank" rel="noopener noreferrer" class="github" >
+            <a href="https://github.com/Tyer23" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub" >
                 <i class="fa-brands fa-github"></i>        
             </a>
-            <a href="https://linkedin.com/in/tyler-luc-25a94029b" target="_blank" rel="noopener noreferrer" class="linkedin" >
+            <a href="https://linkedin.com/in/tyler-luc-25a94029b" target="_blank" rel="noopener noreferrer" class="linkedin" aria-label="LinkedIn" >
                 <i class="fa-brands fa-linkedin"></i>
             </a>
-            <a href="mailto:tylerluc08@gmail.com" class="email" >
+            <a href="mailto:tylerluc08@gmail.com" class="email" aria-label="Email" >
                 <i class="fa-brands fa-google"></i>          
             </a>
          </div>

@@ -13,8 +13,8 @@
         <div v-for="project in allProjects" :key="project.id" class="col-md-6 col-lg-4">
             <!-- Make cards for each projects -->
             <div class="card h-100">
-                <img class="card-img-top" src="../assets/projects.jpg" alt="News" >
-                <h4 class="fw-bold">{{ project.title }}</h4>
+                <img class="card-img-top" :src="imageUrl(project.image)" :alt="`${project.title}`" loading="lazy" />
+                <h2 class="fw-bold">{{ project.title }}</h2>
                 <p>{{ project.content }}</p>
                 <a :href="project.link" target="_blank" rel="noopener noreferrer" class="button">View Project</a>
             </div>
@@ -31,6 +31,12 @@
       data() {
          return {
            allProjects
+         }
+      },
+
+      methods: {
+         imageUrl(path) {
+            return import.meta.env.BASE_URL + path
          }
       }
    }
@@ -85,12 +91,16 @@
 
     .card-img-top {
       display: block;
-      margin: 0 auto;
-      width: 80%;
-      object-fit: contain;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      margin-bottom: 20px;
+      border: 1px solid #d5dce5;
+      border-radius: 8px;
+      object-fit: cover;
+      object-position: top;
     }
 
-    .card h4 {
+    .card h2 {
       margin-top: 0;
       color: #213547;
       font-size: 1.4rem;

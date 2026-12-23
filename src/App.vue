@@ -1,7 +1,13 @@
 <template>
-   <div>
-      <nav :key="navKey" class="navbar navbar-expand-lg navbar-dark fixed-top navbar-animation">
-         <div class="container justify-content-center">
+   <div class="app">
+      <nav class="navbar navbar-expand">
+         <div class="container">
+              <ul class="navbar-nav nav-brand">
+                 <li class="nav-item">
+                   <router-link to="/" class="nav-link brand">Tyler Luc</router-link>
+                 </li>
+              </ul>
+
               <ul class="navbar-nav">
                  <li class="nav-item">
                     <router-link to="/" class="nav-link nav-effect">Home</router-link>
@@ -19,7 +25,7 @@
          </div>
       </nav>
 
-      <div class="page-content container">
+      <main class="page-content container">
          <RouterView v-slot="{ Component, route }">
              <Transition name="page" appear>
                 <div :key="route.fullPath" class="page-wrapper">
@@ -27,8 +33,39 @@
                 </div>
              </Transition>
          </RouterView>
-      </div>
+      </main>
    </div>
+
+   <footer class="foot">
+      <div class="container">
+         <div class="foot-top">
+             <ul class="foot-col">
+                <li><router-link to="/">Home</router-link></li>
+                <li><router-link to="/experiences">Experiences</router-link></li>
+                <li><router-link to="/projects">Projects</router-link></li>
+             </ul>
+
+             <ul class="foot-col">
+                <li><router-link to="/contact">Contact</router-link></li>
+                <li><a href="Tyler Luc - CV.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+             </ul>
+
+             <div class="foot-icons">
+                <a href="https://linkedin.com/in/tyler-luc-25a94029b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/Tyer23" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="mailto:tylerluc08@gmail.com" aria-label="Email">
+                  <i class="fa-brands fa-google"></i>
+                </a>
+             </div>
+         </div>
+
+         <p class="foot-copy">Designed by Tyler Luc.</p>
+      </div>
+   </footer>
 </template>
 
 <script setup>
@@ -73,11 +110,18 @@
    }
 
    /* Navbar text */
+   .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #1e293b;
+      text-decoration: none;
+   }
+   
    .nav-effect {
       color: #003366 !important;
       font-size: 18px;
       font-weight: 500;
-      transition: border color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+      transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
       font-family: Arial, Helvetica, sans-serif;
       text-decoration: none;
       border: 2px solid transparent;
@@ -113,6 +157,102 @@
 
    .page-leave-active {
       transition: none;
+   }
+
+   /* Navbar layout */
+   .app .navbar .container,
+   .app .navbar .navbar-nav {
+      flex-wrap: wrap;
+   }
+
+   .app .navbar .navbar-nav {
+      gap: 4px;
+   }
+
+   .app .navbar .navbar-nav .nav-effect {
+      padding: 8px 14px;
+   }
+
+   /* Smaller links on phones */
+   @media (max-width: 575px) {
+      .app .navbar .navbar-nav {
+         gap: 0;
+      }
+
+      .app .navbar .navbar-nav .nav-effect {
+         padding: 6px;
+         font-size: 16px;
+      }
+   }
+
+   /* Footer */
+   .foot {
+      margin-top: 60px;
+      padding: 36px 0 20px;
+      background: #c9281a;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+   }
+
+   .foot-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr 2fr;
+      gap: 32px;
+      max-width: 1000px;
+      margin: 0 auto;
+   }
+
+   .foot-col {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+   }
+
+   .foot-col li {
+      margin-bottom: 14px;
+   }
+
+   .foot a {
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+   }
+
+   .foot .foot-col a:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+   }
+
+   .foot-icons {
+      display: flex;
+      align-items: flex-start;
+      gap: 28px;
+   }
+
+   .foot-icons a {
+      font-size: 20px;
+      line-height: 1.2;
+      transition: transform 0.2s ease;
+   }
+
+   .foot-icons a:hover {
+      transform: translateY(-3px);
+   }
+
+   .foot-copy {
+      margin: 48px 0 0;
+      font-size: 0.9rem;
+      text-align: center;
+   }
+
+   @media (max-width: 575px) {
+      .foot-top {
+         grid-template-columns: 1fr 1fr;
+      }
+
+      .foot-icons {
+         grid-column: 1 / -1;
+      }
    }
 </style>
 

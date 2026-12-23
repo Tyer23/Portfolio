@@ -23,7 +23,7 @@
                 </div>
 
                 <div class="card">
-                   <h3 class="place">Research Assistant - Swinburne University of Technology</h3>
+                   <h2 class="place">Research Assistant - Swinburne University of Technology</h2>
                    <p class="date">January 2025 - July 2025</p>
 
                    <p class="desc">Assist to develop an AI program for detecting corrosion using drone-captured videos</p>
@@ -41,7 +41,7 @@
                 </div>
 
                 <div class="card">
-                   <h3 class="place">Customer Service and Chef – Grill’d Malvern</h3>
+                   <h2 class="place">Customer Service and Chef – Grill’d Malvern</h2>
                    <p class="date">December 2022 – present</p>
 
                    <p class="desc">Provide high-quality and consistent customer service and promote a healthy work environment to other team members</p>
@@ -187,6 +187,7 @@
       font-weight: 600;
       color: #213547;
       font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.4rem;
     }
 
     .date {

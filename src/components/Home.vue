@@ -1,20 +1,13 @@
 <template>
    <div class="container">
       <div class="left">
-         <h1 class="mt-0">Tyler Luc</h1>
-         <p>Passionate about technology, software development, and artificial intelligence. Enjoy learning new technologies 
-            and applying my programming and communication skills to solve real-life technological problems.</p>
+         <h1 class="mt-0">Hi, I'm <span class="name">Tyler Luc.</span></h1>
+         <p>A Bachelor of Computer Science graduate from Swinburne University of Technology, full of curiosity and creativity, and keen to build innovative technologies.</p>
 
-         <div class="links">
-            <a href="https://github.com/Tyer23" target="_blank" rel="noopener noreferrer" class="github" >
-                <i class="fa-brands fa-github"></i>        
-            </a>
-            <a href="https://linkedin.com/in/tyler-luc-25a94029b" target="_blank" rel="noopener noreferrer" class="linkedin" >
-                <i class="fa-brands fa-linkedin"></i>
-            </a>
-            <a href="mailto:tylerluc08@gmail.com" class="email" >
-                <i class="fa-brands fa-google"></i>          
-            </a>
+         <div class="cta">
+             <router-link to="/projects" class="cta-btn cta-style">Featured projects</router-link>
+
+             <a href="Tyler Luc - CV.pdf" target="_blank" rel="noopener noreferrer" class="cta-btn cta-resume">View resume</a>
          </div>
       </div>
      
@@ -24,12 +17,13 @@
    </div>
 
    <div class="about">
-      <h1 class="mt-0">About Me</h1>
-      <p>My name is Tyler Luc, and I am a recent Bachelor of Computer Science graduate from Swinburne University of Technology, 
-         majoring in Internet of Things and Artificial Intelligence. Through over 3 years of work experience in a fast-paced environment, 
-         I have developed strong teamwork, problem-solving, and communication skills. Combined with my experiences in various programming 
-         languages - including HTML, CSS, and JavaScript (Vue.js, Node.js) - I am eager to apply my technical expertise to develop innovative 
-         solutions that address real-world challenges.</p>
+      <h2 class="mt-0">About Me</h2>
+      <p>Hi, I'm Tyler. I studied Computer Science at Swinburne University of Technology, majoring in Internet of Things and Artificial Intelligence, 
+         and I enjoy using technology to solve real-life problems. I like building websites with tools such as Vue.js and Node.js, and I had the privilege 
+         of being part of the finalist team in two hackathons, working on ideas to improve hospital workflow and protect children online.</p>
+         
+      <p>Outside of tech, I've been developing strong teamwork, problem-solving, and communication skills during my time working as a team member 
+         at Grill'd. I'm now looking for a full-time tech role, where I can put my skills into practice and keep growing professionally.</p>
    </div>
 </template>
 
@@ -57,10 +51,14 @@
 
     .left h1 {
       font-size: 2.5em;
-      font-family: Arial, Helvetica, sans-serif;
-      color: rgb(255, 0, 0);
+      font-family: 'Manrope', Arial, Helvetica, sans-serif;
+      color: #14235a;
       font-weight: bold;
       margin-bottom: 20px;
+    }
+
+    .left h1 .name {
+      color: #e8321f;
     }
 
     .left p {
@@ -69,33 +67,60 @@
       font-size: 1.25em;
     }
 
-    .links {
+    /* CTA buttons */
+    .cta {
       display: flex;
-      flex-direction: row;
-      align-items: center;
-      gap: 20px;
-      margin-top: 24px;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
     }
 
-    .links a {
-      display: inline-flex;
-      font-size: 32px;
+    .cta-btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border: 2px solid #14235a;
+      border-radius: 8px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.4;
       text-decoration: none;
-      transition: transform 0.2s;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
-    .github {
-      color: #181717;
+    .cta-style {
+      background: #14235a;
+      color: #ffffff;
     }
 
-    .linkedin {
-      color: #0A66C2;
+    .cta-style:hover {
+      background: #e8321f;
+      border-color: #e8321f;
+      color: #ffffff;
     }
 
-    .email {
-      color: #EA4335;
+    .cta-option {
+      background: transparent;
+      color: #14235a;
     }
 
+    .touch:hover .cta-option,
+    .touch:focus-within .cta-option {
+      background: #ffffff;
+      border-color: #14235a;
+    }
+
+    .cta-resume {
+      background: transparent;
+      color: #14235a;
+    }
+
+    .cta-resume:hover {
+      background: #14235a;
+      color: #ffffff;
+    }
+    
     .right {
       flex: 0 0 250px;
     }
@@ -116,7 +141,7 @@
       text-align: left;
     }
 
-    .about h1 {
+    .about h2 {
       font-family: Arial, Helvetica, sans-serif;
       font-size: 2.5em;
       font-weight: bold;
