@@ -13,14 +13,11 @@
             <a href="https://linkedin.com/in/tyler-luc-25a94029b" target="_blank" rel="noopener noreferrer" class="linkedin" aria-label="LinkedIn" >
                 <i class="fa-brands fa-linkedin"></i>
             </a>
-            <a href="mailto:tylerluc08@gmail.com" class="email" aria-label="Email" >
-                <i class="fa-brands fa-google"></i>          
-            </a>
          </div>
       </div>
      
       <div class="right">
-         <img src="../assets/photo.jpg" alt="Tyler" />
+         <img src="../assets/melbourne.jpg" alt="Contact" />
       </div>
    </div>
 </template>
@@ -91,13 +88,13 @@
     }
 
     .right {
-      flex: 0 0 360px;
+      flex: 0 0 400px;
     }
 
     .right img {
       display: block;
       width: 100%;
-      max-width: 360px;
+      max-width: 400px;
       height: auto;
       border-radius: 12px;
       object-fit: cover;

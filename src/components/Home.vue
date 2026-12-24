@@ -12,7 +12,7 @@
       </div>
      
       <div class="right">
-         <img src="../assets/photo.jpg" alt="Tyler" />
+         <img src="../assets/home.jpg" alt="Welcome" />
       </div>
    </div>
 

@@ -63,9 +63,6 @@
                 <a href="https://github.com/Tyer23" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                   <i class="fa-brands fa-github"></i>
                 </a>
-                <a href="mailto:tylerluc08@gmail.com" aria-label="Email">
-                  <i class="fa-brands fa-google"></i>
-                </a>
              </div>
          </div>
 
